@@ -115,7 +115,6 @@ The seed script creates the following accounts. All use the password `password12
 | usera@example.com     | Regular user |
 | userb@example.com     | Regular user |
 | userc@example.com     | Regular user |
-| guest@example.com     | Guest        |
 
 The seed data is arranged to exercise the ownership rules: User A owns a post, and Users B and C have each commented on it. Re-running `bun run seed` resets the database to this state.
 
